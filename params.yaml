@@ -1,0 +1,6 @@
+# Sieu tham so cho mo hinh RandomForestClassifier
+# Bo tham so tot nhat tu thuc nghiem Buoc 1
+# Accuracy: 0.6440 | F1: 0.6417
+n_estimators: 200
+max_depth: 10
+min_samples_split: 5
